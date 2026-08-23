@@ -2,7 +2,15 @@ class Solution {
 public:
     string reversePrefix(string s, int k) {
         int n=s.size();
-        reverse(s.begin(),s.begin()+k);
-        return s;
+       int low=0;
+       int high=k-1;
+    while(low<=high){
+        char c=s[low];
+        s[low]=s[high];
+        s[high]=c;
+        low++;
+        high--;
+    }
+    return s;
     }
 };
