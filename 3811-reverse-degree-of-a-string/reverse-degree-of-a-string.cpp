@@ -1,11 +1,9 @@
 class Solution {
 public:
     int reverseDegree(string s) {
-        int n=s.size();
         int sum=0;
-        for(int i=0;i<n;i++){
-            int b=s[i];
-              sum+=((123-b)*(i+1));
+        for(int i=0;i<s.size();i++){
+             sum+=(-(((int)s[i])-123))*(i+1);
         }
         return sum;
     }
