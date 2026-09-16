@@ -10,17 +10,6 @@
  */
 class Solution {
 public:
-int GCD(int x,int y){
-    int val=1;
-    for(int i=1;i<=min(x,y);i++){
-        if(x%i==0&&y%i==0){
-            if(val<i){
-                val=i;
-            }
-        }
-    }
-    return val;
-}
     ListNode* insertGreatestCommonDivisors(ListNode* head) {
         if(head->next==nullptr){
             return head;
@@ -28,7 +17,7 @@ int GCD(int x,int y){
          ListNode * temp=head;
          int value;
          while(temp->next!=nullptr){
-           value= GCD(temp->val,temp->next->val);
+           value= gcd(temp->val,temp->next->val);
            ListNode * move =temp->next;
             ListNode * newnode=new  ListNode(value,nullptr);
             newnode->next=temp->next;
