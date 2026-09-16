@@ -18,11 +18,10 @@ public:
          int value;
          while(temp->next!=nullptr){
            value= gcd(temp->val,temp->next->val);
-           ListNode * move =temp->next;
             ListNode * newnode=new  ListNode(value,nullptr);
             newnode->next=temp->next;
             temp->next=newnode;
-            temp=move;
+            temp=newnode->next;
          }
          return head;
     }
