@@ -1,14 +1,12 @@
 class Solution {
 public:
     char repeatedCharacter(string s) {
-        unordered_set<char>set;
+        unordered_set<char>sets;
         for(int i=0;i<s.size();i++){
-            if(set.count(s[i])==1){
+            if(sets.count(s[i])){
                 return s[i];
             }
-            else{
-                set.insert(s[i]);
-            }
+                sets.insert(s[i]);
         }
         return ' ';
     }
