@@ -10,6 +10,7 @@ public:
     while(i<m){
       int low=0;
       int high=n-1;
+      if(target<=matrix[i][high]){
       while(low<=high){
         int mid=low+(high-low)/2;
         if(matrix[i][mid]==target){
@@ -22,6 +23,7 @@ public:
             low=mid+1;
         }
       }
+    }
       i++;
     }
     return false; 
