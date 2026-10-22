@@ -6,13 +6,12 @@ public:
         for(int i=0;i<k;i++){
             windowsum+=arr[i];
         }
-         if((windowsum/k)>=threshold){
+         if(windowsum>=threshold*k){
                 ans++;
             }
         for(int i=k;i<arr.size();i++){
             windowsum+=arr[i]-arr[i-k];
-             int average=windowsum/k;
-            if(average>=threshold){
+            if(windowsum>=threshold*k){
                 ans++;
             }
         }
