@@ -1,15 +1,11 @@
 class Solution {
 public:
     int minMoves2(vector<int>& nums) {
-    long long min=INT_MAX;
+    sort(nums.begin(),nums.end());
+    int digit=nums.size()/2;
+    int min=0;
     for(int i=0;i<nums.size();i++){
-        long long total=0;
-        for(int j=0;j<nums.size();j++){
-            total+=abs(nums[i]-nums[j]);
-        }
-        if(min>total){
-            min=total;
-        }
+    min+=abs(nums[i]-nums[digit]);
     }  
     return min;  
     }
