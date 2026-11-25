@@ -27,10 +27,6 @@ int height(TreeNode* root){
         if(val>1||val<(-1)){
         return false;
         }
-       if(!isBalanced(root->left)||
-        !isBalanced(root->right)){
-            return false;
-        }
-        return true;
+        return isBalanced(root->left)&&isBalanced(root->right);
     }
 };
